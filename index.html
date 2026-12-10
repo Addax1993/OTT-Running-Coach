@@ -55,7 +55,7 @@ $('#register-submit').onclick=async()=>{
   const email=$('#register-email').value.trim(),password=$('#register-password').value;
   if(!inviteParam()||!email.includes('@')||password.length<8)throw Error('Indique un email valide et un mot de passe de 8 caractères minimum.');
   $('#register-status').textContent='Création en cours…';
-  const redirect=new URL(location.pathname,location.origin);redirect.searchParams.set('invite',inviteParam());
+  const redirect=new globalThis.URL(location.pathname,location.origin);redirect.searchParams.set('invite',inviteParam());
   const res=await fetch(URL+'/auth/v1/signup?redirect_to='+encodeURIComponent(redirect.href),{method:'POST',headers:authHeaders(),body:JSON.stringify({email,password})});
   const data=await res.json();if(!res.ok)throw Error(data.msg||data.error_description||data.message||'Inscription impossible');
   $('#register-status').textContent='Vérifie ton email et ouvre le lien de confirmation. Reviens ensuite dans OTT pour activer ton profil.';
