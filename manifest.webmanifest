@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "OTT Running Coach",
-  "short_name": "OTT Run",
-  "description": "Calculateur de séances et chronos pour OTT Triathlon Team",
+  "name": "OTT Track",
+  "short_name": "OTT Track",
+  "description": "Séances, allures et VMA pour OTT Triathlon Team",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
