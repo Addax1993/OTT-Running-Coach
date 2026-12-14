@@ -1,4 +1,5 @@
-<!doctype html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OTT Track</title><link rel="manifest" href="./manifest.webmanifest?v=track1"><meta name="theme-color" content="#00515c"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="OTT Track"><link rel="apple-touch-icon" href="./ott-run-180-v2.png"><style>
+<!doctype html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OTT Track</title><link rel="manifest" href="./manifest.webmanifest?v=track1"><meta name="theme-color" content="#00515c"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="OTT Track">
+<link rel="apple-touch-icon" href="./ott-run-180-v2.png"><style>
 :root{font:14px system-ui,Arial;color:#153944;background:#f0f6f6}*{box-sizing:border-box}body{margin:0}.app{max-width:900px;margin:auto;padding:12px}header{background:#00515c;color:white;padding:20px;border-radius:15px}header b{font-size:24px}header i{color:#d52879}nav{display:flex;gap:6px;margin:12px 0}button{background:#e2efef;color:#00515c;border:0;border-radius:9px;padding:10px 12px;font-weight:700;cursor:pointer}nav button{flex:1}button.active,.primary{background:#009f98;color:white}.danger{background:#ffe6ef;color:#a21d5c}.card,.group{background:white;border:1px solid #d6e6e6;border-radius:13px;padding:14px;margin:10px 0}.group{padding:0;overflow:hidden}.head{background:#00515c;color:white;padding:12px;font-weight:700}.head small{display:block;font-weight:400}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}label{font-size:12px;font-weight:700;display:block;margin:7px 0;color:#365e65}input,select{width:100%;padding:10px;margin-top:5px;border:1px solid #a8c6c7;border-radius:8px;background:white;color:#163842;font:inherit}h2{font-size:20px}h3{font-size:16px;margin:0 0 10px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.item{padding:10px 0;border-bottom:1px solid #e2ecec}.item:last-child{border:0}.hint{font-size:12px;color:#55737b;line-height:1.5}.metric{background:#e2f5f1;padding:10px;border-radius:8px}.metric strong{display:block;font-size:20px;color:#00515c}.error{color:#b01e5c}.scroll{overflow:auto;padding:8px}table{border-spacing:4px;width:max-content;min-width:100%}td,th{padding:10px;background:#f0f7f7;border-radius:7px;min-width:108px;text-align:center}th{background:#e0f1ef;color:#00515c}td:first-child,th:first-child{position:sticky;left:0;text-align:left;background:#e4f0f0;min-width:110px}.chrono{color:#009f98;font-weight:800;font-size:17px}.rec{color:#d52879;font-size:12px;font-weight:700}.sub{padding:7px 12px;background:#e7f3f2;font-weight:700;font-size:12px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d52879;outline-offset:2px}[hidden]{display:none!important}@media(max-width:400px){.app{padding:7px}.card{padding:10px}button{padding:9px 7px}}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}input,select{min-width:0;max-width:100%}label{min-width:0}.row>*{max-width:100%}}
 
@@ -28,17 +29,28 @@ header.track-header img{display:block;width:100%;height:auto;aspect-ratio:1536/5
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:430px){.athlete-search-heading{align-items:stretch}.athlete-search{max-width:none;flex-basis:100%}}
 textarea{width:100%;padding:10px;margin-top:5px;border:1px solid #a8c6c7;border-radius:8px;background:white;color:#163842;font:inherit;resize:vertical}.block-mode{margin-bottom:6px}.block-note{color:#00515c;font-size:12px}.session-type-choice{border:0;padding:0;margin:12px 0}.session-type-choice legend{font-weight:800;font-size:13px;margin-bottom:8px}.type-tiles{display:flex;gap:10px}.type-tiles button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;min-height:65px;font-size:22px;background:#e8f3f3;border:2px solid transparent}.type-tiles button strong{font-size:13px}.type-tiles button[aria-pressed="true"]{background:#d5f5ee;border-color:#009f98;color:#00515c}@media(max-width:360px){.type-tiles button{flex-direction:column;gap:3px}}
-</style></head><body><main class="app"><header class="track-header"><img src="./ott-track-banner.jpg" alt="OTT TRACK · Séances, allures, VMA" width="1536" height="560"><span class="track-version">V10.3</span></header><p id="status" role="status" aria-live="polite" class="hint">Connexion à Supabase requise.</p><section id="login" class="card"><h2>Connexion OTT</h2><label>Email<input id="email" type="email" autocomplete="username"></label><label>Mot de passe<input id="password" type="password" autocomplete="current-password"></label><p><button id="signin" class="primary">Se connecter</button></p><p class="hint">Coachs et athlètes utilisent le même formulaire.</p><button id="open-register" hidden>Créer mon compte avec une invitation</button> <button id="forgot-password" type="button">Mot de passe oublié ?</button></section><section id="recovery-request" class="card" hidden><h2>Réinitialiser mon mot de passe</h2><label>Adresse email<input id="recovery-email" type="email" autocomplete="email"></label><div class="row"><button id="send-recovery" class="primary" type="button">Recevoir le lien</button><button id="recovery-back" type="button">Retour</button></div><p class="hint" id="recovery-message" aria-live="polite"></p></section><section id="recovery-update" class="card" hidden><h2>Choisir un nouveau mot de passe</h2><label>Nouveau mot de passe (8 caractères minimum)<input id="new-password" type="password" autocomplete="new-password"></label><label>Confirmer le mot de passe<input id="confirm-password" type="password" autocomplete="new-password"></label><button id="save-new-password" type="button" class="primary">Changer mon mot de passe</button><p class="hint" id="new-password-message" aria-live="polite"></p></section><section id="register" class="card" hidden><h2 id="register-heading">Rejoindre OTT Track</h2><p><span id="registration-description">Invitation personnelle reçue de ton coach.</span></p><label>Email<input id="register-email" type="email" autocomplete="email"></label><label>Mot de passe (au moins 8 caractères)<input id="register-password" type="password" autocomplete="new-password"></label><div class="row"><button id="register-submit" class="primary">Créer mon compte</button><button id="register-back">Retour</button></div><p class="hint" id="register-status" aria-live="polite">Un email de confirmation sera envoyé. Ouvre-le sur ce même appareil.</p></section><section id="athlete-space" hidden>
- <div class="card row"><h2 id="athlete-space-title">Mon espace athlète</h2><button id="athlete-logout" type="button">Déconnexion</button></div>
+.outing-card{border:1px solid #d6e6e6;border-radius:11px;padding:13px;margin:10px 0;background:#f7fbfb}.outing-card h4{margin:0 0 6px;font-size:16px}.outing-card p{margin:6px 0;overflow-wrap:anywhere}.outing-actions{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0}.outing-actions button{flex:1 1 100px}.outing-actions button.chosen{background:#009f98;color:white}.outing-actions button:disabled{opacity:.5}#outing-editor textarea{width:100%;padding:10px;border:1px solid #a8c6c7;border-radius:8px;background:white;color:#163842;font:inherit}#athlete-nav{flex-wrap:wrap}#athlete-nav button{flex:1 1 21%;white-space:nowrap;font-size:12px}@media(max-width:390px){#athlete-nav button{flex:1 1 40%}}
+.event-filters{display:flex;gap:8px;margin:10px 0}.event-filters button{flex:1}.event-filters button.active{background:#009f98;color:white}</style></head><body><main class="app"><header class="track-header"><img src="./ott-track-banner.jpg" alt="OTT TRACK · Séances, allures, VMA" width="1536" height="560"><span class="track-version">V11.1 </span></header><p id="status" role="status" aria-live="polite" class="hint">Connexion à Supabase requise.</p><section id="login" class="card"><h2>Connexion OTT</h2><label>Email<input id="email" type="email" autocomplete="username"></label><label>Mot de passe<input id="password" type="password" autocomplete="current-password"></label><p><button id="signin" class="primary">Se connecter</button></p><p class="hint">Coachs et athlètes utilisent le même formulaire.</p><button id="open-register" hidden>Créer mon compte avec une invitation</button> <button id="forgot-password" type="button">Mot de passe oublié ?</button></section><section id="recovery-request" class="card" hidden><h2>Réinitialiser mon mot de passe</h2><label>Adresse email<input id="recovery-email" type="email" autocomplete="email"></label><div class="row"><button id="send-recovery" class="primary" type="button">Recevoir le lien</button><button id="recovery-back" type="button">Retour</button></div><p class="hint" id="recovery-message" aria-live="polite"></p></section><section id="recovery-update" class="card" hidden><h2>Choisir un nouveau mot de passe</h2><label>Nouveau mot de passe (8 caractères minimum)<input id="new-password" type="password" autocomplete="new-password"></label><label>Confirmer le mot de passe<input id="confirm-password" type="password" autocomplete="new-password"></label><button id="save-new-password" type="button" class="primary">Changer mon mot de passe</button><p class="hint" id="new-password-message" aria-live="polite"></p></section><section id="register" class="card" hidden><h2 id="register-heading">Rejoindre OTT Track</h2><p><span id="registration-description">Invitation personnelle reçue de ton coach.</span></p><label>Email<input id="register-email" type="email" autocomplete="email"></label><label>Mot de passe (au moins 8 caractères)<input id="register-password" type="password" autocomplete="new-password"></label><div class="row"><button id="register-submit" class="primary">Créer mon compte</button><button id="register-back">Retour</button></div><p class="hint" id="register-status" aria-live="polite">Un email de confirmation sera envoyé. Ouvre-le sur ce même appareil.</p></section><section id="athlete-space" hidden> <div class="card row"><h2 id="athlete-space-title">Mon espace athlète</h2><button id="athlete-logout" type="button">Déconnexion</button></div>
  <nav aria-label="Navigation athlète" id="athlete-nav">
   <button type="button" data-athlete-tab="session" class="active" aria-selected="true">Séance</button>
   <button type="button" data-athlete-tab="pace" aria-selected="false">Tableau</button>
-  <button type="button" data-athlete-tab="vma" aria-selected="false">Ma VMA</button>
+  <button type="button" data-athlete-tab="outings" aria-selected="false">Sorties / Compét.</button><button type="button" data-athlete-tab="vma" aria-selected="false">Profil</button>
  </nav>
  <section id="athlete-tab-session"><div class="card"><h3>Mes séances publiées</h3><label for="athlete-session-select">Choisir une séance<select id="athlete-session-select" aria-label="Choisir une séance" disabled></select></label><div id="my-sessions" aria-live="polite"></div></div></section>
  <section id="athlete-tab-pace" hidden><div class="card"><h3>Mon tableau d'allures</h3><p id="pace-vma-label" class="hint"></p><p class="hint">Allures théoriques calculées à partir de ta VMA. Fais glisser le tableau horizontalement pour voir toutes les distances.</p><div class="scroll pace-scroll"><table class="pace-table"><thead id="pace-head"></thead><tbody id="pace-body"></tbody></table></div><p class="hint">Les valeurs 5 km et 10 km sont des équivalences mathématiques à l'intensité indiquée, pas des prédictions de course.</p></div></section>
- <section id="athlete-tab-vma" hidden><div class="card"><h3>Mon profil · VMA</h3><p id="athlete-name"></p><label>Ma VMA (km/h)<input id="my-vma" type="number" min="1" max="35" step="0.1"></label><button id="update-vma" class="primary">Mettre à jour ma VMA</button><p class="hint" id="my-vma-status" aria-live="polite">Une modification recalcule tes chronos, tes répétitions et ton tableau d'allures.</p></div></section>
-</section><div id="workspace" hidden><div class="row card"><label style="flex:1">Groupe d'entraînement<select id="group"></select></label><button id="logout">Déconnexion</button></div><nav><button data-tab="ath" class="active">Athlètes</button><button data-tab="ses">Séance</button><button data-tab="coach">Coach</button><button data-tab="admin" id="admin-tab" hidden>Administration</button></nav><section id="ath"><h2>Athlètes</h2><div class="card"><h3>Gérer les groupes</h3><div class="row"><input id="groupname" placeholder="Nom du nouveau groupe" style="flex:1;min-width:150px"><button id="addgroup">+ Groupe</button></div><p class="hint">Groupes initiaux : Adultes et Jeunes. Un athlète peut appartenir à plusieurs groupes.</p></div><div class="card"><h3 id="ath-title">Ajouter un athlète</h3><div class="grid"><label>Nom<input id="athname" maxlength="60"></label><label>VMA (km/h)<input id="athvma" type="number" min="1" max="35" step="0.1" value="15"></label></div><p><button id="saveath" class="primary">Ajouter</button> <button id="cancelath" hidden>Annuler</button></p></div><div class="card"><div class="athlete-search-heading"><h3>Athlètes du groupe</h3><div class="athlete-search"><label for="athlete-search" class="sr-only">Rechercher un athlète</label><input id="athlete-search" type="search" placeholder="🔎 Rechercher…" autocomplete="off" aria-controls="athlist"><button id="clear-athlete-search" type="button" aria-label="Effacer la recherche" hidden>✕</button></div></div><p id="athlete-search-feedback" class="hint" role="status" aria-live="polite" hidden></p><div id="athlist"></div><p class="hint">Retirer un athlète l'enlève du groupe, mais conserve son compte et son accès à OTT Track.</p></div><div class="card"><h3>Ajouter un athlète existant au groupe</h3><div class="row"><select id="existing" style="flex:1"></select><button id="join">Ajouter</button></div><div id="pending-athletes"></div></div></section><section id="ses" hidden><h2>Séance</h2><div class="card"><label>Séance enregistrée<select id="session"></select></label><div class="row"><button id="newsession">+ Nouvelle séance</button><button id="deletesession" class="danger">Supprimer la séance</button></div><label>Nom de la séance<input id="sessionname" maxlength="100" placeholder="Séance du mercredi"></label><div class="grid"><label>Date<input id="sessiondate" type="date"></label><label>VMA de référence<input id="ref" type="number" min="1" max="35" step="0.1" value="16"></label></div><fieldset class="session-type-choice"><legend>Type de séance</legend><div class="type-tiles"><button type="button" data-session-type="track" aria-pressed="true">🏟️<strong>Piste / Fractionné</strong></button><button type="button" data-session-type="free" aria-pressed="false">🌳<strong>Séance libre</strong></button></div></fieldset><select id="session-type" hidden><option value="track">Piste / Fractionné</option><option value="free">Séance libre</option></select><div id="free-session-fields" hidden><label>Consignes de Mégane<textarea id="free-instructions" rows="6" maxlength="6000" placeholder="Ex. 45 min EF, puis 10 × 15 s d’accélérations en côte."></textarea></label><p class="hint">Ces consignes seront affichées telles quelles, sans adaptation automatique.</p></div><label>Publication<select id="session-status"><option value="draft">Brouillon (coachs uniquement)</option><option value="published">Publiée (visible par les athlètes)</option></select></label><p class="hint" id="save-indicator" aria-live="polite">Sauvegarde automatique activée.</p></div><div id="track-session-fields"><div id="blocks"></div><div class="row"><button id="addblock" class="primary">+ Ajouter un bloc</button><button id="coachlink">Voir les chronos →</button></div><div class="card grid"><div class="metric">Effort total<strong id="effort">0:00</strong></div><div class="metric">Avec récupérations<strong id="duration">0:00</strong></div></div></div></section><section id="admin" hidden><h2>Administration OTT</h2><div class="card"><h3>Inviter un coach</h3><label>Nom du coach<input id="coach-name" maxlength="100" placeholder="Prénom et nom"></label><button id="create-coach-invite" class="primary" type="button">Générer une invitation</button><p id="coach-invite-status" class="hint" aria-live="polite"></p><div id="coach-invite-result" hidden><label>Lien d'invitation<input id="coach-invite-link" readonly></label><button id="copy-coach-invite" type="button">Copier le lien</button></div></div><div class="card"><h3>Coachs autorisés</h3><div id="coach-list"></div><p id="coach-active-feedback" class="hint" aria-live="polite"></p><p class="hint">Un coach désactivé ne peut plus accéder aux données OTT. Les invitations créent des comptes Coach, jamais Admin.</p></div></section><section id="coach" hidden><h2>Vue Coach · Séance complète</h2><div class="card"><label for="coach-session-select">Choisir un entraînement<select id="coach-session-select" aria-label="Choisir un entraînement"></select></label><p class="hint">Séances du groupe sélectionné, de la plus récente à la plus ancienne.</p></div><p class="hint">Mêmes distances et répétitions sur toute la séance = même groupe. Même chrono arrondi sur tous les blocs = même sous-groupe.</p><div id="coach-reference"></div><div id="results"></div></section></div></main><script>
+ <section id="athlete-tab-outings" hidden>
+ <div class="card"><div class="row"><h3>Sorties / Compétitions</h3><button type="button" id="new-outing" class="primary">+ Proposer une sortie</button></div>
+ <div class="event-filters" role="group" aria-label="Type d’événement"><button type="button" id="filter-outings" class="active" aria-pressed="true">🚴 Sorties</button><button type="button" id="filter-competitions" aria-pressed="false">🏆 Compétitions</button></div><p class="hint">Événements partagés avec les groupes de l’organisateur.</p><div id="outing-list" aria-live="polite"></div></div>
+ <div class="card" id="outing-editor" hidden><h3 id="outing-editor-title">Proposer une sortie</h3>
+ <div class="grid"><label>Sport<select id="outing-sport"><option value="run">🏃 Course</option><option value="bike">🚴 Vélo</option><option value="multitransition">🔄 Multi-transition</option><option value="openwater">🏊 Eau libre</option><option value="triathlon">🏊🚴🏃 Triathlon</option></select></label>
+ <label>Date et heure<input type="datetime-local" id="outing-start"></label>
+ <label>Lieu de départ<input id="outing-place" maxlength="200" placeholder="Ex. Place de l'Église"></label></div>
+ <label>Description<textarea id="outing-description" maxlength="2000" rows="3" placeholder="Ex. Sortie cool de 2 h, on reste ensemble !"></textarea></label>
+ <div class="row"><button type="button" id="save-outing" class="primary">Publier la sortie</button><button type="button" id="cancel-outing-editor">Annuler</button></div>
+ <p id="outing-editor-message" class="hint" aria-live="polite"></p></div></section>
+ <section id="athlete-tab-vma" hidden><div class="card"><h3>Mon profil</h3><p id="athlete-name"></p><label>Ma VMA (km/h)<input id="my-vma" type="number" min="1" max="35" step="0.1"></label><button id="update-vma" class="primary">Mettre à jour ma VMA</button><p class="hint" id="my-vma-status" aria-live="polite">Une modification recalcule tes chronos, tes répétitions et ton tableau d'allures.</p></div>
+ <div class="card"><h3>Notifications des sorties</h3><p class="hint">Active les notifications pour recevoir les nouvelles sorties des groupes auxquels tu appartiens. Sur iPhone, ouvre OTT Track depuis l’écran d’accueil.</p><div class="row"><button id="enable-push" type="button" class="primary">🔔 Activer les notifications</button><button id="disable-push" type="button" hidden>Désactiver</button></div><p id="push-status" class="hint" role="status" aria-live="polite">Notifications non configurées sur cet appareil.</p></div></section>
+</section><div id="workspace" hidden><div class="row card"><label style="flex:1">Groupe d'entraînement<select id="group"></select></label><button id="logout">Déconnexion</button></div><nav><button data-tab="ath" class="active">Athlètes</button><button data-tab="ses">Séance</button><button data-tab="coach">Coach</button><button data-tab="outings">Sorties / Compét.</button><button data-tab="admin" id="admin-tab" hidden>Administration</button></nav><section id="ath"><h2>Athlètes</h2><div class="card"><h3>Gérer les groupes</h3><div class="row"><input id="groupname" placeholder="Nom du nouveau groupe" style="flex:1;min-width:150px"><button id="addgroup">+ Groupe</button></div><p class="hint">Groupes initiaux : Adultes et Jeunes. Un athlète peut appartenir à plusieurs groupes.</p></div><div class="card"><h3 id="ath-title">Ajouter un athlète</h3><div class="grid"><label>Nom<input id="athname" maxlength="60"></label><label>VMA (km/h)<input id="athvma" type="number" min="1" max="35" step="0.1" value="15"></label></div><p><button id="saveath" class="primary">Ajouter</button> <button id="cancelath" hidden>Annuler</button></p></div><div class="card"><div class="athlete-search-heading"><h3>Athlètes du groupe</h3><div class="athlete-search"><label for="athlete-search" class="sr-only">Rechercher un athlète</label><input id="athlete-search" type="search" placeholder="🔎 Rechercher…" autocomplete="off" aria-controls="athlist"><button id="clear-athlete-search" type="button" aria-label="Effacer la recherche" hidden>✕</button></div></div><p id="athlete-search-feedback" class="hint" role="status" aria-live="polite" hidden></p><div id="athlist"></div><p class="hint">Retirer un athlète l'enlève du groupe, mais conserve son compte et son accès à OTT Track.</p></div><div class="card"><h3>Ajouter un athlète existant au groupe</h3><div class="row"><select id="existing" style="flex:1"></select><button id="join">Ajouter</button></div><div id="pending-athletes"></div></div></section><section id="ses" hidden><h2>Séance</h2><div class="card"><label>Séance enregistrée<select id="session"></select></label><div class="row"><button id="newsession">+ Nouvelle séance</button><button id="deletesession" class="danger">Supprimer la séance</button></div><label>Nom de la séance<input id="sessionname" maxlength="100" placeholder="Séance du mercredi"></label><div class="grid"><label>Date<input id="sessiondate" type="date"></label><label>VMA de référence<input id="ref" type="number" min="1" max="35" step="0.1" value="16"></label></div><fieldset class="session-type-choice"><legend>Type de séance</legend><div class="type-tiles"><button type="button" data-session-type="track" aria-pressed="true">🏟️<strong>Piste / Fractionné</strong></button><button type="button" data-session-type="free" aria-pressed="false">🌳<strong>Séance libre</strong></button></div></fieldset><select id="session-type" hidden><option value="track">Piste / Fractionné</option><option value="free">Séance libre</option></select><div id="free-session-fields" hidden><label>Consignes de Mégane<textarea id="free-instructions" rows="6" maxlength="6000" placeholder="Ex. 45 min EF, puis 10 × 15 s d’accélérations en côte."></textarea></label><p class="hint">Ces consignes seront affichées telles quelles, sans adaptation automatique.</p></div><label>Publication<select id="session-status"><option value="draft">Brouillon (coachs uniquement)</option><option value="published">Publiée (visible par les athlètes)</option></select></label><p class="hint" id="save-indicator" aria-live="polite">Sauvegarde automatique activée.</p></div><div id="track-session-fields"><div id="blocks"></div><div class="row"><button id="addblock" class="primary">+ Ajouter un bloc</button><button id="coachlink">Voir les chronos →</button></div><div class="card grid"><div class="metric">Effort total<strong id="effort">0:00</strong></div><div class="metric">Avec récupérations<strong id="duration">0:00</strong></div></div></div></section><section id="admin" hidden><h2>Administration OTT</h2><div class="card"><h3>Inviter un coach</h3><label>Nom du coach<input id="coach-name" maxlength="100" placeholder="Prénom et nom"></label><button id="create-coach-invite" class="primary" type="button">Générer une invitation</button><p id="coach-invite-status" class="hint" aria-live="polite"></p><div id="coach-invite-result" hidden><label>Lien d'invitation<input id="coach-invite-link" readonly></label><button id="copy-coach-invite" type="button">Copier le lien</button></div></div><div class="card"><h3>Coachs autorisés</h3><div id="coach-list"></div><p id="coach-active-feedback" class="hint" aria-live="polite"></p><p class="hint">Un coach désactivé ne peut plus accéder aux données OTT. Les invitations créent des comptes Coach, jamais Admin.</p></div></section><section id="coach" hidden><h2>Vue Coach · Séance complète</h2><div class="card"><label for="coach-session-select">Choisir un entraînement<select id="coach-session-select" aria-label="Choisir un entraînement"></select></label><p class="hint">Séances du groupe sélectionné, de la plus récente à la plus ancienne.</p></div><p class="hint">Mêmes distances et répétitions sur toute la séance = même groupe. Même chrono arrondi sur tous les blocs = même sous-groupe.</p><div id="coach-reference"></div><div id="results"></div></section></div></main><script>
 (()=>{'use strict';
 const URL='https://ycavxqpjoudrrzqkgbdi.supabase.co',KEY='sb_publishable_sRSc5z5OVAY-RaZvFmJjaQ_nOTmBG-b';
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),valid=(n,a,b)=>Number.isFinite(n)&&n>=a&&n<=b,fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')},short=s=>{s=Math.round(s);return s>=60?Math.floor(s/60)+"'"+String(s%60).padStart(2,'0')+'″':s+'″'},pace=(d,v,p)=>d*3.6/(v*p/100);
@@ -76,7 +88,7 @@ function adaptBlock(b,referenceVma,athleteVma){
  return best;
 }
 let invitations=[],auth=null,groups=[],athletes=[],members=[],sessions=[],blocks=[],selectedSession=null,editingAth=null,role=null,myAthlete=null;let headerTimer=null,headerVersion=0,creating=null,headerSerial=Promise.resolve();const timers=new Map();
-const AUTH_KEY='ott_auth';
+const AUTH_KEY='ott_auth_prod';
 const storeAuth=()=>{if(auth?.access_token&&auth?.refresh_token)localStorage.setItem(AUTH_KEY,JSON.stringify(auth))};
 const forgetAuth=()=>{localStorage.removeItem(AUTH_KEY);sessionStorage.removeItem(AUTH_KEY)};
 let refreshPromise=null;
@@ -102,8 +114,8 @@ await loadSessions();renderAth();renderSession();renderCoach()}
 async function loadSessions(){sessions=await api('sessions','select=id,name,group_id,coach_id,session_date,reference_vma,status,session_type,free_instructions&group_id=eq.'+encodeURIComponent(groupId())+'&order=session_date.desc,created_at.desc');if(!sessions.some(s=>s.id===selectedSession))selectedSession=sessions[0]?.id||null;await loadBlocks()}
 async function loadBlocks(){blocks=selectedSession?await api('session_blocks','select=*&session_id=eq.'+selectedSession+'&order=block_order'):[]}
 async function signIn(){try{$('#recovery-request').hidden=true;$('#recovery-update').hidden=true;msg('Connexion…');const email=$('#email').value.trim(),password=$('#password').value;if(!email||!password)throw Error('Renseigne ton email et ton mot de passe.');const a=await request('/auth/v1/token?grant_type=password',{method:'POST',body:{email,password},authRequired:false});auth=a;storeAuth();await enterRole();msg('Connecté · données synchronisées avec Supabase')}catch(e){auth=null;forgetAuth();$('#login').hidden=false;$('#workspace').hidden=true;$('#athlete-space').hidden=true;msg(e.message,true)}}
-$('#signin').onclick=signIn;$('#logout').onclick=async()=>{try{await request('/auth/v1/logout',{method:'POST'})}catch(e){}auth=null;forgetAuth();$('#workspace').hidden=true;$('#athlete-space').hidden=true;$('#login').hidden=false;role=null;$('#admin-tab').hidden=true;$('#admin').hidden=true;msg('Déconnecté')};
-function show(t){['ath','ses','coach','admin'].forEach(x=>{$('#'+x).hidden=x!==t;document.querySelector('[data-tab="'+x+'"]').classList.toggle('active',x===t)});if(t==='coach')renderCoach();if(t==='admin')renderAdmin()}
+$('#signin').onclick=signIn;$('#logout').onclick=async()=>{try{await request('/auth/v1/logout',{method:'POST'})}catch(e){}auth=null;forgetAuth();$('#workspace').hidden=true;$('#athlete-space').hidden=true;$('#login').hidden=false;role=null;myAthlete=null;outings=[];$('#admin-tab').hidden=true;$('#admin').hidden=true;msg('Déconnecté')};
+function show(t){['ath','ses','coach','admin'].forEach(x=>{$('#'+x).hidden=x!==t;document.querySelector('[data-tab="'+x+'"]').classList.toggle('active',x===t)});const panel=$('#athlete-tab-outings');if(t==='outings'){if(panel.parentElement!==$('#workspace'))$('#workspace').appendChild(panel);panel.hidden=false;loadOutings()}else if(panel.parentElement===$('#workspace'))panel.hidden=true;document.querySelector('[data-tab="outings"]').classList.toggle('active',t==='outings');if(t==='coach')renderCoach();if(t==='admin')renderAdmin()}
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>show(b.dataset.tab));$('#group').onchange=async()=>{try{$('#athlete-search').value='';clearTimeout(headerTimer);headerVersion++;selectedSession=null;await loadSessions();renderAth();renderSession();renderCoach();msg('Groupe chargé')}catch(e){msg(e.message,true)}};
 const groupAthletes=()=>athletes.filter(a=>a.active===true&&members.some(m=>m.group_id===groupId()&&m.athlete_id===a.id));
 function athleteInvitationState(a){
@@ -465,7 +477,7 @@ async function enterRole(){
   if(coachInviteParam())history.replaceState(null,'',location.pathname);
   role=coaches[0].role==='admin'?'admin':'coach';
   $('#admin-tab').hidden=role!=='admin';$('#login').hidden=true;$('#register').hidden=true;
-  $('#athlete-space').hidden=true;$('#workspace').hidden=false;await load();return;
+  $('#athlete-space').hidden=true;$('#workspace').hidden=false;await load();consumeNotificationLink();return;
  }
  let own=await api('athletes','select=id,name,vma&user_id=eq.'+auth.user.id);
  if(!own.length&&coachInviteParam()){
@@ -483,8 +495,8 @@ async function enterRole(){
   $('#register').hidden=true;$('#login').hidden=false;
   msg('Compte non associé à une fiche OTT. Vérifie ton invitation ou contacte ton coach.',true);return;
  }
- role='athlete';showAthleteTab('session');$('#workspace').hidden=true;
- $('#login').hidden=true;$('#register').hidden=true;$('#athlete-space').hidden=false;await loadAthlete();
+ role='athlete';selectedAthleteSession=null;showAthleteTab('session');$('#workspace').hidden=true;
+ $('#login').hidden=true;$('#register').hidden=true;$('#athlete-space').hidden=false;await loadAthlete();consumeNotificationLink();
 }
 let athletePublishedSessions=[],athleteGroupNames=new Map(),selectedAthleteSession=null;
 const sessionDateLabel=date=>{
@@ -533,16 +545,182 @@ async function loadAthlete(){
  const today=new Date(),day=[today.getFullYear(),String(today.getMonth()+1).padStart(2,'0'),String(today.getDate()).padStart(2,'0')].join('-');const next=athletePublishedSessions.filter(x=>x.session_date>=day).sort((a,b)=>a.session_date.localeCompare(b.session_date))[0];select.value=athletePublishedSessions.some(s=>s.id===previous)?previous:(next||athletePublishedSessions[0]).id;
  await renderSelectedAthleteSession();
 }
+
+// Production : sorties collectives multi-groupes, sans notifications push.
+let outings=[],outingEditingId=null,eventFilter='outing';
+const outingDate=iso=>new Intl.DateTimeFormat('fr-BE',{dateStyle:'full',timeStyle:'short',timeZone:'Europe/Brussels'}).format(new Date(iso));
+const outingDateInput=iso=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Brussels',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(iso)).replace(' ','T');
+function outingToIso(value){
+ if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(value))throw Error('Date et heure invalides');
+ const naive=new Date(value+':00Z');
+ function offsetAt(d){const x=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Brussels',timeZoneName:'shortOffset'}).formatToParts(d).find(x=>x.type==='timeZoneName')?.value||'GMT+1';const m=x.match(/GMT([+-])(\d{1,2})(?::(\d{2}))?/);return m?(Number(m[2])*60+Number(m[3]||0))*(m[1]==='+'?1:-1):60}
+ const guess=new Date(naive.getTime()-offsetAt(naive)*60000);
+ const date=new Date(naive.getTime()-offsetAt(guess)*60000);
+ if(outingDateInput(date)!==value)throw Error('Heure locale inexistante ou ambiguë : choisis une autre heure');
+ return date.toISOString();
+}
+const sportNames={run:'🏃 Course',bike:'🚴 Vélo',multitransition:'🔄 Multi-transition',openwater:'🏊 Eau libre',triathlon:'🏊🚴🏃 Triathlon'};
+function selectEventFilter(type){eventFilter=type;for(const [id,v] of [['filter-outings','outing'],['filter-competitions','competition']]){const b=$('#'+id);b.classList.toggle('active',type===v);b.setAttribute('aria-pressed',String(type===v))}$('#new-outing').textContent=type==='competition'?'+ Proposer une compétition':'+ Proposer une sortie';$('#outing-editor').hidden=true;outingEditingId=null;loadOutings()}
+$('#filter-outings').onclick=()=>selectEventFilter('outing');$('#filter-competitions').onclick=()=>selectEventFilter('competition');
+async function loadOutings(){
+ if(!auth?.user||!['athlete','coach','admin'].includes(role))return;
+ const holder=$('#outing-list');holder.textContent='Chargement des sorties…';
+ try{
+  // RLS returns only the outings shared with this account.
+  const list=await api('group_outings','select=*&order=starts_at.asc');
+  const responses=list.length?await api('outing_attendance','select=outing_id,user_id,response&outing_id=in.('+list.map(o=>o.id).join(',')+')'):[];
+  const now=Date.now();
+  outings=list.slice().sort((a,b)=>{
+   const fa=a.status==='active'&&Date.parse(a.starts_at)>=now?0:1,fb=b.status==='active'&&Date.parse(b.starts_at)>=now?0:1;
+   return fa-fb||(fa===0?Date.parse(a.starts_at)-Date.parse(b.starts_at):Date.parse(b.starts_at)-Date.parse(a.starts_at));
+  });
+  if(!outings.length){holder.textContent='Aucun événement proposé pour le moment.';return}
+  const cards=[];
+  for(const o of outings){
+   if((o.event_type||'outing')!==eventFilter)continue;
+   const rs=responses.filter(r=>r.outing_id===o.id),mine=rs.find(r=>r.user_id===auth.user.id)?.response;
+   const canRespond=o.status==='active'&&Date.parse(o.starts_at)>now;
+   let firstNames=[];
+   if(rs.some(r=>r.response==='yes'))try{firstNames=await request('/rest/v1/rpc/ott_outing_participant_names',{method:'POST',body:{p_outing:o.id}})}catch(e){}
+   const owner=o.created_by===auth.user.id,canEdit=owner||role==='coach'||role==='admin';
+   cards.push(`<article class="outing-card" data-outing-id="${o.id}"><div class="row"><h4>${sportNames[o.sport]||'Événement'}</h4>${o.status==='cancelled'?'<span class="rec">Annulée</span>':''}</div>
+   <p><strong>${esc(outingDate(o.starts_at))}</strong></p><p>📍 ${esc(o.departure_place)}</p><p style="white-space:pre-wrap">${esc(o.description||'Aucune description.')}</p>
+   <p class="hint">${rs.filter(r=>r.response==='yes').length} participant(s) · ${rs.filter(r=>r.response==='no').length} absent(s)</p>
+   ${firstNames.length?`<p class="hint">Participants : ${firstNames.map(n=>esc(n.first_name)).join(', ')}</p>`:''}
+   <div class="outing-actions"><button type="button" data-outing-response="${o.id}" data-answer="yes" class="${mine==='yes'?'chosen':''}" ${canRespond?'':'disabled'}>✓ Je participe</button>
+   <button type="button" data-outing-response="${o.id}" data-answer="no" class="${mine==='no'?'chosen':''}" ${canRespond?'':'disabled'}>✕ Je ne participe pas</button>
+   ${canEdit&&o.status==='active'?`<button type="button" data-edit-outing="${o.id}">Modifier</button><button type="button" data-cancel-outing="${o.id}" class="danger">Annuler la sortie</button>`:''}</div></article>`);
+  }
+  holder.innerHTML=cards.join('')||(eventFilter==='competition'?'Aucune compétition proposée pour le moment.':'Aucune sortie proposée pour le moment.');
+ }catch(e){holder.textContent='Impossible de charger les sorties : '+e.message}
+}
+$('#new-outing').onclick=()=>{
+ outingEditingId=null;$('#outing-editor-title').textContent=eventFilter==='competition'?'Proposer une compétition':'Proposer une sortie';$('#save-outing').textContent='Publier la sortie';
+ $('#outing-sport').value='run';$('#outing-place').value='';$('#outing-description').value='';$('#outing-start').value='';
+ $('#outing-editor-message').textContent='';$('#outing-editor').hidden=false;$('#outing-editor').scrollIntoView({block:'nearest'});
+};
+$('#cancel-outing-editor').onclick=()=>{$('#outing-editor').hidden=true;outingEditingId=null};
+$('#save-outing').onclick=async()=>{
+ const btn=$('#save-outing');btn.disabled=true;
+ try{
+  const sport=$('#outing-sport').value,departure_place=$('#outing-place').value.trim(),description=$('#outing-description').value.trim();
+  const starts_at=outingToIso($('#outing-start').value);
+  if(!Object.hasOwn(sportNames,sport))throw Error('Sport invalide');
+  if(departure_place.length<2||departure_place.length>200||description.length>2000)throw Error('Lieu ou description invalide');
+  if(Date.parse(starts_at)<=Date.now())throw Error('Choisis une date future');
+  if(outingEditingId){await api('group_outings','id=eq.'+outingEditingId,{method:'PATCH',body:{sport,starts_at,departure_place,description}})}
+  else await request('/rest/v1/rpc/ott_create_outing',{method:'POST',body:{p_sport:sport,p_starts_at:starts_at,p_place:departure_place,p_description:description,p_event_type:eventFilter}});
+  $('#outing-editor').hidden=true;outingEditingId=null;await loadOutings();
+ }catch(e){$('#outing-editor-message').textContent='Erreur : '+e.message}
+ finally{btn.disabled=false}
+};
+$('#outing-list').addEventListener('click',async e=>{
+ const response=e.target.closest('[data-outing-response]'),edit=e.target.closest('[data-edit-outing]'),cancel=e.target.closest('[data-cancel-outing]');
+ if(response){
+  try{await api('outing_attendance','on_conflict=outing_id,user_id',{method:'POST',body:{outing_id:response.dataset.outingResponse,user_id:auth.user.id,response:response.dataset.answer},prefer:'resolution=merge-duplicates'});await loadOutings()}
+  catch(err){msg('Participation : '+err.message,true)}return;
+ }
+ if(edit){const o=outings.find(x=>x.id===edit.dataset.editOuting);if(!o)return;
+  outingEditingId=o.id;$('#outing-editor-title').textContent='Modifier la sortie';$('#save-outing').textContent='Enregistrer';
+  $('#outing-sport').value=o.sport;$('#outing-start').value=outingDateInput(o.starts_at);
+  $('#outing-place').value=o.departure_place;$('#outing-description').value=o.description;$('#outing-editor').hidden=false;$('#outing-editor').scrollIntoView({block:'nearest'});return;
+ }
+ if(cancel){const o=outings.find(x=>x.id===cancel.dataset.cancelOuting);if(!o||!confirm('Annuler cette sortie pour tous les participants ?'))return;
+  try{await api('group_outings','id=eq.'+o.id,{method:'PATCH',body:{status:'cancelled'}});await loadOutings()}
+  catch(err){msg('Annulation : '+err.message,true)}
+ }
+});
+const VAPID_PUBLIC_KEY='BJCGI08pW6n5vkzJYUScmtJTLwlo_aQ1Zfi6blX24cewQcf4NZW-jpDAyuJ5nVaW-weJ6tZdtwAt8v5JBavOkeA';
+function urlBase64ToUint8Array(base64String){
+ const padding='='.repeat((4-base64String.length%4)%4);
+ const raw=atob((base64String+padding).replace(/-/g,'+').replace(/_/g,'/'));
+ return Uint8Array.from(raw,c=>c.charCodeAt(0));
+}
+function pushMessage(text){$('#push-status').textContent=text}
+async function pushReady(){
+ if(!('serviceWorker' in navigator)||!('PushManager' in window)||!('Notification' in window)){
+  pushMessage('Ce navigateur ne prend pas en charge les notifications Web Push. Sur iPhone, installe OTT Track sur l’écran d’accueil (iOS 16.4+).');return null;
+ }
+ if(!auth?.access_token){pushMessage('Connecte-toi avant d’activer les notifications.');return null}
+ return navigator.serviceWorker.ready;
+}
+async function refreshPushState(){
+ const reg=await pushReady();if(!reg)return;
+ const sub=await reg.pushManager.getSubscription();
+ $('#disable-push').hidden=!sub;
+ $('#enable-push').textContent=sub?'🔔 Notifications activées':'🔔 Activer les notifications';
+ pushMessage(sub?'Cet appareil est abonné aux notifications.':'Notifications désactivées sur cet appareil.');
+}
+$('#enable-push').addEventListener('click',async()=>{
+ const btn=$('#enable-push');btn.disabled=true;
+ try{
+  const reg=await pushReady();if(!reg)return;
+  if(VAPID_PUBLIC_KEY.startsWith('PRODUCTION_'))throw Error('Clé publique VAPID de production non configurée');
+  const permission=await Notification.requestPermission();
+  if(permission!=='granted'){pushMessage('Autorisation refusée ou non accordée. Tu peux la modifier dans les réglages iPhone.');return}
+  let sub=await reg.pushManager.getSubscription();
+  if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:urlBase64ToUint8Array(VAPID_PUBLIC_KEY)});
+  const data=sub.toJSON();
+  const keys=data.keys||{};
+  if(!data.endpoint||!keys.p256dh||!keys.auth)throw Error('Abonnement incomplet');
+  await api('push_subscriptions','on_conflict=endpoint',{method:'POST',body:{user_id:auth.user.id,endpoint:data.endpoint,p256dh:keys.p256dh,auth_secret:keys.auth,updated_at:new Date().toISOString()},prefer:'resolution=merge-duplicates'});
+  pushMessage('✅ Notifications activées pour cet appareil.');
+  $('#disable-push').hidden=false;
+  btn.textContent='🔔 Notifications activées';
+ }catch(e){pushMessage('Activation impossible : '+e.message)}finally{btn.disabled=false}
+});
+$('#disable-push').addEventListener('click',async()=>{
+ const btn=$('#disable-push');btn.disabled=true;
+ try{
+  const reg=await pushReady();if(!reg)return;
+  const sub=await reg.pushManager.getSubscription();
+  if(sub){
+   await api('push_subscriptions','endpoint=eq.'+encodeURIComponent(sub.endpoint),{method:'DELETE'});
+   await sub.unsubscribe();
+  }
+  pushMessage('Notifications désactivées sur cet appareil.');
+  btn.hidden=true;$('#enable-push').textContent='🔔 Activer les notifications';
+ }catch(e){pushMessage('Désactivation impossible : '+e.message)}finally{btn.disabled=false}
+});
+function openNotifiedOuting(outId,eventType){
+ const target=eventType==='competition'?'competition':'outing';
+ if(eventFilter!==target){eventFilter=target;
+  for(const [id,v] of [['filter-outings','outing'],['filter-competitions','competition']]){
+   const b=$('#'+id);b.classList.toggle('active',target===v);b.setAttribute('aria-pressed',String(target===v));
+  }
+  $('#new-outing').textContent=target==='competition'?'+ Proposer une compétition':'+ Proposer une sortie';
+ }
+
+ if(!auth?.user||!role)return;
+ if(role==='athlete')showAthleteTab('outings');
+ else show('outings');
+ if(outId){
+  // Scroll after async outing list is rendered.
+  setTimeout(()=>{
+   const row=document.querySelector('[data-outing-id="'+CSS.escape(outId)+'"]');
+   if(row)row.scrollIntoView({behavior:'smooth',block:'center'});
+  },900);
+ }
+}
+function consumeNotificationLink(){
+ const params=new URLSearchParams(location.search);
+ if(params.get('tab')!=='outings')return;
+ const id=params.get('outing');const eventType=params.get('event_type');
+ if(auth?.user&&role){openNotifiedOuting(id,eventType);history.replaceState(null,'',location.pathname);}
+}
+navigator.serviceWorker?.addEventListener('message',event=>{
+ if(event.data?.type==='OTT_OPEN_OUTING')openNotifiedOuting(event.data.outing||null,event.data.event_type||'outing');
+});
 const paceDistances=[100,200,300,400,500,600,800,1000,1200,1500,5000,10000];
 const paceIntensities=[85,90,95,100,105,110];
 function showAthleteTab(tab){
- for(const key of ['session','pace','vma']){
+ for(const key of ['session','pace','outings','vma']){
   $('#athlete-tab-'+key).hidden=key!==tab;
   const button=document.querySelector('[data-athlete-tab="'+key+'"]');
   button.classList.toggle('active',key===tab);
   button.setAttribute('aria-selected',String(key===tab));
  }
- if(tab==='pace')renderPaceTable();
+ if(tab==='vma')refreshPushState();if(tab==='pace')renderPaceTable();if(tab==='outings'){const panel=$('#athlete-tab-outings');if(panel.parentElement!==$('#athlete-space'))$('#athlete-space').appendChild(panel);loadOutings();}
 }
 document.querySelectorAll('[data-athlete-tab]').forEach(b=>b.addEventListener('click',()=>showAthleteTab(b.dataset.athleteTab)));
 function paceFormat(seconds){
