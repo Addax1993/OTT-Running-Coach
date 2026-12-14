@@ -438,7 +438,7 @@ $('#register-submit').onclick=async()=>{
   const redirect=new globalThis.URL(location.pathname,location.origin);redirect.searchParams.set(coachInviteParam()?'coach_invite':'invite',anyInviteParam());
   const res=await fetch(URL+'/auth/v1/signup?redirect_to='+encodeURIComponent(redirect.href),{method:'POST',headers:authHeaders(),body:JSON.stringify({email,password})});
   const data=await res.json();if(!res.ok)throw Error(data.msg||data.error_description||data.message||'Inscription impossible');
-  $('#register-status').textContent='Vérifie ton email et ouvre le lien de confirmation. Reviens ensuite dans OTT pour activer ton profil.';
+  $('#register-status').textContent='Vérifie ton email et ouvre le lien de confirmation. Reviens ensuite  pour activer ton profil.';
  }catch(e){$('#register-status').textContent=e.message}
 };
 async function permanentlyDeleteAthlete(id){
@@ -639,7 +639,7 @@ $('#save-outing').onclick=async()=>{
    link.searchParams.set('tab','outings');
    link.searchParams.set('outing',o.id);
    link.searchParams.set('event_type',o.event_type==='competition'?'competition':'outing');
-   return [kind+' OTT Track',title,'📅 '+outingDate(o.starts_at),'📍 '+o.departure_place,o.description||'', '👉 Retrouve les détails et confirme ta participation dans OTT Track :',link.href].filter(Boolean).join('\n');
+   return [kind+' OTT Track',title,'📅 '+outingDate(o.starts_at),'📍 '+o.departure_place,o.description||'', '👉 Retrouve les détails et confirme ta participation dans l'app OTT :',link.href].filter(Boolean).join('\n');
   }
   async function shareOuting(id){
    const o=outings.find(x=>x.id===id);if(!o)return;
