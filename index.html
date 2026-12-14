@@ -37,7 +37,7 @@ textarea{width:100%;padding:10px;margin-top:5px;border:1px solid #a8c6c7;border-
 #workspace nav {flex-wrap:wrap;}
 #workspace nav button {flex:1 1 28%;font-size:12px;}
 @media(max-width:420px){#athlete-nav button{flex:1 1 40%;font-size:12px;}#workspace nav button{flex:1 1 30%;}}
-.outing-group-choice{display:flex;align-items:center;gap:9px;font-size:14px;margin:9px 0}.outing-group-choice input{width:auto;margin:0;accent-color:#009f98}#outing-coach-groups{min-width:0;border:1px solid #a8c6c7;border-radius:10px}</style></head><body><main class="app"><header class="track-header"><img src="./ott-track-banner.jpg" alt="OTT TRACK · Séances, allures, VMA" width="1536" height="560"><span class="track-version">V11.1.3 </span></header><p id="status" role="status" aria-live="polite" class="hint">Connexion à Supabase requise.</p><section id="login" class="card"><h2>Connexion OTT</h2><label>Email<input id="email" type="email" autocomplete="username"></label><label>Mot de passe<input id="password" type="password" autocomplete="current-password"></label><p><button id="signin" class="primary">Se connecter</button></p><p class="hint">Coachs et athlètes utilisent le même formulaire.</p><button id="open-register" hidden>Créer mon compte avec une invitation</button> <button id="forgot-password" type="button">Mot de passe oublié ?</button></section><section id="recovery-request" class="card" hidden><h2>Réinitialiser mon mot de passe</h2><label>Adresse email<input id="recovery-email" type="email" autocomplete="email"></label><div class="row"><button id="send-recovery" class="primary" type="button">Recevoir le lien</button><button id="recovery-back" type="button">Retour</button></div><p class="hint" id="recovery-message" aria-live="polite"></p></section><section id="recovery-update" class="card" hidden><h2>Choisir un nouveau mot de passe</h2><label>Nouveau mot de passe (8 caractères minimum)<input id="new-password" type="password" autocomplete="new-password"></label><label>Confirmer le mot de passe<input id="confirm-password" type="password" autocomplete="new-password"></label><button id="save-new-password" type="button" class="primary">Changer mon mot de passe</button><p class="hint" id="new-password-message" aria-live="polite"></p></section><section id="register" class="card" hidden><h2 id="register-heading">Rejoindre OTT Track</h2><p><span id="registration-description">Invitation personnelle reçue de ton coach.</span></p><label>Email<input id="register-email" type="email" autocomplete="email"></label><label>Mot de passe (au moins 8 caractères)<input id="register-password" type="password" autocomplete="new-password"></label><div class="row"><button id="register-submit" class="primary">Créer mon compte</button><button id="register-back">Retour</button></div><p class="hint" id="register-status" aria-live="polite">Un email de confirmation sera envoyé. Ouvre-le sur ce même appareil.</p></section><section id="athlete-space" hidden> <div class="card row"><h2 id="athlete-space-title">Mon espace athlète</h2><button id="athlete-logout" type="button">Déconnexion</button></div>
+.outing-group-choice{display:flex;align-items:center;gap:9px;font-size:14px;margin:9px 0}.outing-group-choice input{width:auto;margin:0;accent-color:#009f98}#outing-coach-groups{min-width:0;border:1px solid #a8c6c7;border-radius:10px}</style></head><body><main class="app"><header class="track-header"><img src="./ott-track-banner.jpg" alt="OTT TRACK · Séances, allures, VMA" width="1536" height="560"><span class="track-version">V11.4 </span></header><p id="status" role="status" aria-live="polite" class="hint">Connexion à Supabase requise.</p><section id="login" class="card"><h2>Connexion OTT</h2><label>Email<input id="email" type="email" autocomplete="username"></label><label>Mot de passe<input id="password" type="password" autocomplete="current-password"></label><p><button id="signin" class="primary">Se connecter</button></p><p class="hint">Coachs et athlètes utilisent le même formulaire.</p><button id="open-register" hidden>Créer mon compte avec une invitation</button> <button id="forgot-password" type="button">Mot de passe oublié ?</button></section><section id="recovery-request" class="card" hidden><h2>Réinitialiser mon mot de passe</h2><label>Adresse email<input id="recovery-email" type="email" autocomplete="email"></label><div class="row"><button id="send-recovery" class="primary" type="button">Recevoir le lien</button><button id="recovery-back" type="button">Retour</button></div><p class="hint" id="recovery-message" aria-live="polite"></p></section><section id="recovery-update" class="card" hidden><h2>Choisir un nouveau mot de passe</h2><label>Nouveau mot de passe (8 caractères minimum)<input id="new-password" type="password" autocomplete="new-password"></label><label>Confirmer le mot de passe<input id="confirm-password" type="password" autocomplete="new-password"></label><button id="save-new-password" type="button" class="primary">Changer mon mot de passe</button><p class="hint" id="new-password-message" aria-live="polite"></p></section><section id="register" class="card" hidden><h2 id="register-heading">Rejoindre OTT Track</h2><p><span id="registration-description">Invitation personnelle reçue de ton coach.</span></p><label>Email<input id="register-email" type="email" autocomplete="email"></label><label>Mot de passe (au moins 8 caractères)<input id="register-password" type="password" autocomplete="new-password"></label><div class="row"><button id="register-submit" class="primary">Créer mon compte</button><button id="register-back">Retour</button></div><p class="hint" id="register-status" aria-live="polite">Un email de confirmation sera envoyé. Ouvre-le sur ce même appareil.</p></section><section id="athlete-space" hidden> <div class="card row"><h2 id="athlete-space-title">Mon espace athlète</h2><button id="athlete-logout" type="button">Déconnexion</button></div>
  <nav aria-label="Navigation athlète" id="athlete-nav">
   <button type="button" data-athlete-tab="session" class="active" aria-selected="true">Séance</button>
   <button type="button" data-athlete-tab="pace" aria-selected="false">Tableau</button>
@@ -605,6 +605,7 @@ async function loadOutings(){
    ${firstNames.length?`<p class="hint">Participants : ${firstNames.map(n=>esc(n.first_name)).join(', ')}</p>`:''}
    <div class="outing-actions"><button type="button" data-outing-response="${o.id}" data-answer="yes" class="${mine==='yes'?'chosen':''}" ${canRespond?'':'disabled'}>✓ Je participe</button>
    <button type="button" data-outing-response="${o.id}" data-answer="no" class="${mine==='no'?'chosen':''}" ${canRespond?'':'disabled'}>✕ Je ne participe pas</button>
+     <button type="button" data-share-outing="${o.id}" aria-label="Partager cet événement">📤 Partager</button>
    ${canEdit&&o.status==='active'?`<button type="button" data-edit-outing="${o.id}">Modifier</button><button type="button" data-cancel-outing="${o.id}" class="danger">Annuler la sortie</button>`:''}</div></article>`);
   }
   holder.innerHTML=cards.join('')||(eventFilter==='competition'?'Aucune compétition proposée pour le moment.':'Aucune sortie proposée pour le moment.');
@@ -631,8 +632,31 @@ $('#save-outing').onclick=async()=>{
  }catch(e){$('#outing-editor-message').textContent='Erreur : '+e.message}
  finally{btn.disabled=false}
 };
+  function outingShareText(o){
+   const kind=o.event_type==='competition'?'🏆 Compétition':'🚴 Sortie';
+   const title=o.event_type==='competition'&&o.title?o.title:(sportNames[o.sport]||'Événement OTT');
+   const link=new URL(location.pathname,location.origin);
+   link.searchParams.set('tab','outings');
+   link.searchParams.set('outing',o.id);
+   link.searchParams.set('event_type',o.event_type==='competition'?'competition':'outing');
+   return [kind+' OTT Track',title,'📅 '+outingDate(o.starts_at),'📍 '+o.departure_place,o.description||'', '👉 Retrouve les détails et confirme ta participation dans OTT Track :',link.href].filter(Boolean).join('\n');
+  }
+  async function shareOuting(id){
+   const o=outings.find(x=>x.id===id);if(!o)return;
+   const text=outingShareText(o);
+   if(navigator.share){
+    try{await navigator.share({text});return}catch(e){if(e.name==='AbortError')return;}
+   }
+   // WhatsApp fallback for browsers without Web Share API.
+   const whatsapp='https://wa.me/?text='+encodeURIComponent(text);
+   const opened=window.open(whatsapp,'_blank','noopener,noreferrer');
+   if(opened)return;
+   try{await navigator.clipboard.writeText(text);msg('Message de partage copié. Colle-le dans WhatsApp.');}
+   catch(e){window.prompt('Copie ce message pour le partager :',text);}
+  }
 $('#outing-list').addEventListener('click',async e=>{
- const response=e.target.closest('[data-outing-response]'),edit=e.target.closest('[data-edit-outing]'),cancel=e.target.closest('[data-cancel-outing]');
+    const share=e.target.closest('[data-share-outing]');if(share){await shareOuting(share.dataset.shareOuting);return;}
+const response=e.target.closest('[data-outing-response]'),edit=e.target.closest('[data-edit-outing]'),cancel=e.target.closest('[data-cancel-outing]');
  if(response){
   try{await api('outing_attendance','on_conflict=outing_id,user_id',{method:'POST',body:{outing_id:response.dataset.outingResponse,user_id:auth.user.id,response:response.dataset.answer},prefer:'resolution=merge-duplicates'});await loadOutings()}
   catch(err){msg('Participation : '+err.message,true)}return;
