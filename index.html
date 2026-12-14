@@ -635,7 +635,7 @@ $('#save-outing').onclick=async()=>{
   function outingShareText(o){
    const kind=o.event_type==='competition'?'🏆 Compétition':'🚴 Sortie';
    const title=o.event_type==='competition'&&o.title?o.title:(sportNames[o.sport]||'Événement OTT');
-   const link=new URL(location.pathname,location.origin);
+   const link=new globalThis.URL(location.pathname,location.origin);
    link.searchParams.set('tab','outings');
    link.searchParams.set('outing',o.id);
    link.searchParams.set('event_type',o.event_type==='competition'?'competition':'outing');
@@ -898,4 +898,18 @@ setInterval(()=>refreshIfNeeded().then(checkAccountAccess),60000);
 restoreAuth().catch(e=>msg(e.message,true));
 /*if(stored){auth=JSON.parse(stored);if(auth?.access_token){$('#login').hidden=true;$('#workspace').hidden=false;load().then(()=>msg('Connecté · données synchronisées')).catch(e=>{msg(e.message,true);$('#login').hidden=false;$('#workspace').hidden=true})}}}catch(e){forgetAuth()} */
 })();
-</script><script>if("serviceWorker" in navigator && location.protocol==="https:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{scope:"./"}).catch(console.warn));}</script><!-- Visual in this file was generated with Microsoft Copilot. --></body></html>
+</script><script>if("serviceWorker" in navigator && location.protocol==="https:"){
+ let hadController=!!navigator.serviceWorker.controller;
+ let reloading=false;
+ navigator.serviceWorker.addEventListener("controllerchange",()=>{
+  if(hadController&&!reloading){reloading=true;location.reload();}
+  hadController=true;
+ });
+ window.addEventListener("load",async()=>{
+  try{
+   const reg=await navigator.serviceWorker.register("./sw.js",{scope:"./",updateViaCache:"none"});
+   await reg.update();
+   document.addEventListener("visibilitychange",()=>{if(!document.hidden)reg.update().catch(console.warn)});
+  }catch(e){console.warn(e)}
+ });
+}</script><!-- Visual in this file was generated with Microsoft Copilot. --></body></html>
